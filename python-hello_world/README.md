@@ -9,3 +9,4 @@ Holberton School Python introduction tasks.
 - `6-concat.py`: concatenates two strings and prints a welcome message.
 - `7-edges.py`: slices a word into its first, last and middle parts.
 - `8-concat_edges.py`: builds a new sentence from slices of a string.
+- `9-easter_egg.py`: prints The Zen of Python.
