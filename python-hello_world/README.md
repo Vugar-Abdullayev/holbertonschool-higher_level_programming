@@ -8,3 +8,4 @@ Holberton School Python introduction tasks.
 - `5-print_string.py`: prints a string 3 times, then its first 9 characters.
 - `6-concat.py`: concatenates two strings and prints a welcome message.
 - `7-edges.py`: slices a word into its first, last and middle parts.
+- `8-concat_edges.py`: builds a new sentence from slices of a string.
